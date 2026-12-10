@@ -1,6 +1,12 @@
 # DIGO Roadmap
 
-DIGO is focused on AI agents, developer tools and digital-service infrastructure on Solana. This roadmap is conditional on delivery, security, user demand and legal review. No dates are promised until work is resourced.
+DIGO is focused on AI agents, developer tools and digital-service infrastructure on Solana. This roadmap is conditional on delivery, security, user demand, legal review and available resources. The dates below are provisional project targets, not guaranteed launch commitments.
+
+## Time-bound product and infrastructure targets
+
+- **April 2027 — DIGO Exchange:** planned target for a DIGO-branded exchange product. Launch remains conditional on legal/regulatory review, licensing where required, security, custody, operational controls, liquidity arrangements and technical readiness.
+- **By 31 December 2027 — DIGO Network:** long-term target for an initial proprietary DIGO blockchain network. Protocol architecture, consensus, validator design, token economics, interoperability and security must be designed, tested and independently assessed first.
+- These targets do not mean that the exchange or proprietary network is currently live. Dates may change. The existing DIGO token remains on Solana Mainnet Beta unless a separately announced and technically verified migration is completed.
 
 ## Phase 0 — Foundation
 - Finalize brand assets and public metadata.
