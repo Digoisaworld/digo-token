@@ -28,8 +28,8 @@ These are proposed differentiators. Before presenting them as competitive advant
 ## Evidence room — required before submitting
 | Evidence | Current status | Required artifact |
 |---|---|---|
-| Website | Deployment not verified; Pages setup failing | Live site, uptime and accessibility checks |
-| Whitepaper | Working draft | Reviewed final PDF/versioned source |
+| Website | GitHub Pages build and deployment successful; custom domain and URL consistency still pending | Canonical custom-domain site, HTTPS, uptime and link checks |
+| Whitepaper | Version 1.2 PDF and matching roadmap targets published; final review still required | Reviewed PDF/versioned source with named team and legal contact details |
 | AI MVP | Not evidenced as live | Public demo, source/release, user metrics |
 | Tokenomics | Incomplete | Allocation table, wallet ownership, vesting, unlocks, supply methodology |
 | Mint authority | Active | Public control policy, multisig plan, issuance disclosure |
