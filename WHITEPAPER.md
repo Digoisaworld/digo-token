@@ -1,5 +1,5 @@
 # DIGO Whitepaper
-**Version:** 1.1 working draft · **Date:** 11 December 2026  
+**Version:** 1.2 working draft · **Date:** 11 December 2026  
 **Status:** Public project concept and technical disclosure — not an audited protocol specification, securities offering document, or promise of future delivery.
 
 ## Abstract
