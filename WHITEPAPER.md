@@ -1,5 +1,5 @@
 # DIGO Whitepaper
-**Version:** 1.0 working draft · **Date:** 17 November 2026  
+**Version:** 1.1 working draft · **Date:** 11 December 2026  
 **Status:** Public project concept and technical disclosure — not an audited protocol specification, securities offering document, or promise of future delivery.
 
 ## Abstract
@@ -73,6 +73,14 @@ Before market expansion, the project intends to publish:
 - change-management policy for metadata and critical infrastructure.
 
 A multisig reduces single-key operational risk but does not itself cap supply or guarantee honest governance. Any authority change must be verified on-chain and disclosed with its transaction signature.
+
+## 8.1 Time-bound product and infrastructure targets
+
+**DIGO Exchange — planned target: April 2027.** The project intends to work toward a DIGO-branded exchange product approximately four months after 11 December 2026. This is a target, not a guarantee. Launch depends on legal and regulatory assessment, licensing where required, security review, custody and operational controls, liquidity arrangements, technical testing and partner readiness. The project does not represent that an exchange is currently operating.
+
+**DIGO Network — long-term target: by 31 December 2027.** The project intends to investigate and develop a proprietary blockchain network for the wider DIGO ecosystem. Protocol architecture, consensus, validator design, token economics, interoperability, security model and migration implications remain to be designed and independently assessed. This is a development objective, not a live network or finalized technical specification. The existing DIGO token remains on Solana Mainnet Beta unless and until any separately announced, technically verified migration is completed with clear user safeguards.
+
+These targets are additional to the phased AI-agent and digital-services roadmap below. Dates may change as technical, legal, security and resourcing assessments progress.
 
 ## 8. Development roadmap
 **Phase 0 — Transparency foundation:** publish token facts, authority disclosures, risk policy, project contacts and legal review.  
